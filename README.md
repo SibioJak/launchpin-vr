@@ -1,6 +1,6 @@
 # LaunchPin VR
 
-# ⬇️ [DOWNLOAD LAUNCHPIN VR](https://github.com/SibioJak/launchpin-vr/releases/download/v1.1.69/LaunchPin_VR_Setup_1.1.69.exe)
+# ⬇️ [DOWNLOAD LAUNCHPIN VR](https://github.com/SibioJak/launchpin-vr/releases/download/v1.1.70/LaunchPin_VR_Setup_1.1.70.exe)
 
 **That link always gets you the latest version** — one file,
 `LaunchPin VR Setup`. Run it and you're installing. (Windows will
@@ -33,6 +33,7 @@ LaunchPin VR doesn't replace Visual Pinball — it drives it.
 - **Setup in the room** — a setup panel inside VR handles the room
   and score operations, and LaunchPin tells you plainly in the
   headset if a desktop-side preliminary is missing.
+- **Tournament Room stays current** — the weekly boards refresh even when the league changes the shape of its answers; anything LaunchPin cannot read is skipped and the reason is shown in the room.
 - **Updates** — LaunchPin checks this repo's `version.json` at
   launch and tells you in the room when a newer version is here.
 
