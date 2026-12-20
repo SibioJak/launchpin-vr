@@ -1,8 +1,8 @@
 # LaunchPin VR
 
-# ⬇️ [DOWNLOAD LAUNCHPIN VR 2.1.0](https://github.com/SibioJak/launchpin-vr/releases/download/v2.1.0/LaunchPin.VR.Setup.2.1.0.exe)
+# ⬇️ [DOWNLOAD LAUNCHPIN VR 2.1.1](https://github.com/SibioJak/launchpin-vr/releases/download/v2.1.1/LaunchPin.VR.Setup.2.1.1.exe)
 
-One file, `LaunchPin VR Setup 2.1.0`. Run it and you're installing.
+One file, `LaunchPin VR Setup 2.1.1`. Run it and you're installing.
 Older versions and release notes are on the
 [releases page](https://github.com/SibioJak/launchpin-vr/releases).
 
